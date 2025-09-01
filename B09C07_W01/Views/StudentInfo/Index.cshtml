@@ -1,0 +1,27 @@
+﻿@model IEnumerable<B09C07_W01.Models.Student>
+
+    <a asp-action="Create" asp-controller="StudentInfo" >Add</a>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <td>Name</td>
+                <td>Age</td>
+           
+            <td>Contact</td>
+            <td>Email</td>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Name</td>
+                <td>@student.Age</td>
+            
+                <td>@student.ContactNo</td>
+                <td>@student.Email</td>
+            </tr>
+        }
+        </tbody>
+
+    </table>
