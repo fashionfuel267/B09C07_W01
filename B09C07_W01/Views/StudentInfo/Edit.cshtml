@@ -1,0 +1,26 @@
+﻿@model B09C07_W01.Models.Student
+@{
+    ViewData["Title"] = "Enter Student Information";
+}
+<form asp-action="Edit">
+    <div>
+        <input type="hidden" asp-for="Id" />
+        <label>Name</label>
+        <input type="text" asp-for="Name" />
+    </div>
+    <div>
+        <label>Email</label>
+        <input type="text" asp-for="Email" />
+    </div>
+    <div>
+        <label>Age</label>
+        <input type="number" asp-for="Age" />
+    </div>
+    <div>
+        <label>Contact No</label>
+        <input type="text" asp-for="ContactNo" />
+    </div>
+    <div>
+        <button type="submit" class="btn btn-primary">Update Changes</button>
+    </div>
+</form>
